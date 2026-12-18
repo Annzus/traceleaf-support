@@ -322,6 +322,7 @@ body:has(dialog[open]){overflow:hidden}
  .byline{border-right:0;padding-right:0}
  .reader .byline h1{font-size:11vw}
  :lang(de) .reader .byline h1{font-size:7.8vw}
+ .page-privacy:lang(es) .reader .byline h1{font-size:10vw;-webkit-hyphens:none;hyphens:none}
  .page-support .reader .byline h1{font-size:16.6vw}
  .email{margin-top:10vw}
  .page-support .email{margin-top:12vw}
