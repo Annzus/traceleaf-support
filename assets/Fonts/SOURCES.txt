@@ -1,0 +1,3 @@
+DMSans.woff2  https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2
+SourceSerif4Italic.woff2  https://fonts.gstatic.com/s/sourceserif4/v15/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_ESGD2QYxoUKIkn98poVhtDMQCjDDUXmAz.woff2
+SourceSerif4.woff2  https://fonts.gstatic.com/s/sourceserif4/v15/vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUDf2OAVIJmeUDygwjivBtnhtdDs4DrjTMXw.woff2
